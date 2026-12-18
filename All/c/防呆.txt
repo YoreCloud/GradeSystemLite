@@ -1,0 +1,4 @@
+讲解师:无痛看懂代码
+小组工作报告：这是真的（
+如何打开程序：进入GradeSystemLitew文件夹：双击打开GradeSystemLite
+如何找到源代码：进入GradeSystemLitew文件夹:进入src-lite文件夹-：双击第一个
